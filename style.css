@@ -6,7 +6,7 @@
 
 body {
   font-family: Arial, sans-serif;
-  background-color: #e0457b;
+  background-color: #2563b8;
   color: white;
 }
 
@@ -44,7 +44,7 @@ body {
   width: 90px;
   height: 90px;
   border-radius: 50%;
-  background-color: #c92f64;
+  background-color: #17427f;
 }
 
 .profile__name {
@@ -133,15 +133,15 @@ body {
 }
 
 .skills__item--first {
-  background: conic-gradient(#f58fb0 20%, white 20%);
+  background: conic-gradient(#7fb0ee 20%, white 20%);
 }
 
 .skills__item--second {
-  background: conic-gradient(#f58fb0 30%, white 30%);
+  background: conic-gradient(#7fb0ee 30%, white 30%);
 }
 
 .skills__item--third {
-  background: conic-gradient(#f58fb0 45%, white 45%);
+  background: conic-gradient(#7fb0ee 45%, white 45%);
 }
 
 .skills__text {
@@ -151,7 +151,7 @@ body {
   width: 100%;
   height: 100%;
   border-radius: 50%;
-  background-color: #e0457b;
+  background-color: #2563b8;
   font-size: 12px;
   font-weight: bold;
   text-align: center;
