@@ -1,0 +1,207 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e0457b;
+  color: white;
+}
+
+.portfolio {
+  max-width: 1200px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 40px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+/* Profile */
+.profile {
+  text-align: center;
+}
+
+.profile__photo {
+  position: relative;
+  width: 400px;
+}
+
+.profile__img {
+  display: block;
+  width: 100%;
+  border-radius: 50%;
+}
+
+.profile__ball {
+  position: absolute;
+  right: 10px;
+  bottom: 0;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background-color: #c92f64;
+}
+
+.profile__name {
+  margin-top: 30px;
+  font-family: Georgia, serif;
+  font-size: 52px;
+}
+
+/* Info */
+.info {
+  width: 540px;
+}
+
+/* About */
+.about__title {
+  font-family: Georgia, serif;
+  font-size: 34px;
+}
+
+.about__text {
+  margin-top: 12px;
+  line-height: 1.6;
+}
+
+/* Education, Experience */
+.row {
+  display: flex;
+  margin-top: 28px;
+}
+
+.row__title {
+  width: 150px;
+  margin-bottom: 14px;
+  padding-top: 14px;
+  font-family: Georgia, serif;
+  font-size: 24px;
+  border-top: 1px solid white;
+  border-right: 1px solid white;
+  border-top-right-radius: 14px;
+}
+
+.row__content {
+  flex: 1;
+  margin-top: 14px;
+  margin-left: -1px;
+  padding: 0 18px 12px;
+  border-left: 1px solid white;
+  border-bottom: 1px solid white;
+  border-bottom-left-radius: 14px;
+}
+
+.row__name {
+  font-size: 15px;
+}
+
+.row__text {
+  margin-top: 4px;
+  font-size: 15px;
+}
+
+/* Skills */
+.skills {
+  display: flex;
+  align-items: center;
+  margin-top: 32px;
+}
+
+.skills__title {
+  width: 150px;
+  font-family: Georgia, serif;
+  font-size: 24px;
+}
+
+.skills__list {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+}
+
+.skills__item {
+  width: 96px;
+  height: 96px;
+  padding: 9px;
+  border-radius: 50%;
+}
+
+.skills__item--first {
+  background: conic-gradient(#f58fb0 20%, white 20%);
+}
+
+.skills__item--second {
+  background: conic-gradient(#f58fb0 30%, white 30%);
+}
+
+.skills__item--third {
+  background: conic-gradient(#f58fb0 45%, white 45%);
+}
+
+.skills__text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: #e0457b;
+  font-size: 12px;
+  font-weight: bold;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* Telefon va planshet */
+@media (max-width: 1000px) {
+  .portfolio {
+    flex-direction: column;
+    justify-content: center;
+    gap: 40px;
+  }
+
+  .info {
+    width: 100%;
+    max-width: 540px;
+  }
+}
+
+@media (max-width: 500px) {
+  .profile__photo {
+    width: 260px;
+    margin: 0 auto;
+  }
+
+  .profile__ball {
+    width: 60px;
+    height: 60px;
+  }
+
+  .profile__name {
+    font-size: 38px;
+  }
+
+  .row__title {
+    width: 125px;
+    font-size: 20px;
+  }
+
+  .skills {
+    display: block;
+  }
+
+  .skills__list {
+    margin-top: 16px;
+  }
+
+  .skills__item {
+    width: 90px;
+    height: 90px;
+  }
+}
